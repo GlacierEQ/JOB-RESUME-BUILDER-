@@ -75,6 +75,20 @@
         "tests/run-store.test.ts"
       ],
       "claim_ceiling": "Local browser persistence mechanics are implemented; server-side identity, cross-device sync, encryption policy, and production retention governance are not established."
+    },
+    {
+      "capability_id": "deterministic-zero-key-compilation",
+      "summary": "Execute deterministic, zero-API-key JD keyword alignment, XYZ bullet strengthening, truthfulness checking, and multi-format export artifact compilation (ATS text, auditable JSON, printable HTML, and presentation HTML) over a bounded HTTP API route.",
+      "implementation_refs": [
+        "app/api/compile-dynamic/route.ts",
+        "services/dynamic-generator.ts",
+        "lib/dynamic-compiler.ts"
+      ],
+      "verification_refs": [
+        "tests/compile-dynamic.test.ts",
+        "tests/dynamic-compiler.test.ts"
+      ],
+      "claim_ceiling": "Deterministic offline compilation and artifact generation are tested; external LLM semantic rewriting and automated job-board submission are not performed."
     }
   ],
   "truth_boundary": {

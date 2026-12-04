@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# compiled cli & test outputs
+/.cli-dist/
+/.test-dist/
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# godmode verification logs
+/.godmode/

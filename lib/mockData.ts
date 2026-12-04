@@ -7,6 +7,7 @@ export const mockResume: ResumeProfile = {
     phone: "+1 (555) 019-2834",
     location: "San Francisco, CA",
     website: "github.com/alexmercer",
+    linkedin: "",
   },
   summary: "Results-driven Software Engineer with 4 years of experience specializing in building responsive, accessible web applications. Experienced in React, JavaScript, Node.js, and standard web technologies. Passionate about optimization and clean, readable code architectures.",
   skills: [

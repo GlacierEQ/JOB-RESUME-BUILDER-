@@ -1,8 +1,8 @@
 {
   "company_count": 47,
-  "output_sha256": "762b9b81c70150a0fdfa1d3ad38b879abeba9aee3919e3820671c67a0b1df41d",
+  "output_sha256": "d65b7569e938f6ad93bc5e30020a959e6c941408e6299b285cdb214994293b6c",
   "schema": "glaciereq.resume-application-intelligence-receipt.v1",
-  "source_commit": "f464a2531182171de2816151d928f339a414b3eb",
-  "source_digest": "5c06cb95c3aca3c87a149c7e967ea688626a406e5de68d5f5b93863d9641cb6a",
+  "source_commit": "7cbb2e1000edc254ed1990a12e4e145937ee153a",
+  "source_digest": "3ff2b24029acfd34625d47f3c7cbcf6aefabc3e4450a121a2eea059791612163",
   "status": "PASS"
 }
